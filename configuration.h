@@ -1,6 +1,6 @@
 #include "utils.h"
 
-void configure() {
+static inline void configure() {
     global.configuration.theme.background = "rgba(10, 10, 10, 0.95)";
     global.configuration.theme.foreground = "#ffffff";
     global.configuration.theme.color0 = "#121111";

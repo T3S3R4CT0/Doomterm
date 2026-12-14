@@ -143,25 +143,6 @@ void spawnAndConfigureTerminalAndWindow() {
 }
 
 void freeGlobals() {
-  free(global.configuration.theme.background);
-  free(global.configuration.theme.foreground);
-  free(global.configuration.theme.color0);
-  free(global.configuration.theme.color1);
-  free(global.configuration.theme.color2);
-  free(global.configuration.theme.color3);
-  free(global.configuration.theme.color4);
-  free(global.configuration.theme.color5);
-; free(global.configuration.theme.color6);
-  free(global.configuration.theme.color7);
-  free(global.configuration.theme.brightColor0);
-  free(global.configuration.theme.brightColor1);
-  free(global.configuration.theme.brightColor2);
-  free(global.configuration.theme.brightColor3);
-  free(global.configuration.theme.brightColor4);
-  free(global.configuration.theme.brightColor5);
-  free(global.configuration.theme.brightColor6);
-  free(global.configuration.theme.brightColor7);
-
   g_free(global.command[0]);
 
   gtk_widget_destroy(global.window);
