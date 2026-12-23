@@ -22,5 +22,5 @@ static inline void configure() {
     
 
     global.configuration.font.type = "BigBlueTerm437 Nerd Font";
-    global.configuration.font.size = 9;
+    global.configuration.font.size = 8;
 }
